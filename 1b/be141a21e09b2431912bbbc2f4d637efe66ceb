@@ -1,0 +1,199 @@
+.github/workflows/release-docker-npu-nightly.yml
+  s_abdfe3df753d43::t_be571755232886 86
+.github/workflows/release-docker-npu.yml
+  s_abdfe3df753d43::t_040074f5313a60 97
+docker/npu.Dockerfile
+  s_abdfe3df753d43::t_a8a4725a2964f5 56
+docs/docs/advanced_features/engram.mdx
+  s_abdfe3df753d43::t_38bebf2dcdc060 24,146-155,202-203
+docs/docs/hardware-platforms/ascend-npus/reference/environment_variables.mdx
+  s_abdfe3df753d43::t_97bdbb39af76af 30-34
+docs/docs/hardware-platforms/cpu_server.mdx
+  s_abdfe3df753d43::t_5a92f60d006dc3 24,27,30-31
+docs/docs/hardware-platforms/xpu.mdx
+  s_abdfe3df753d43::t_15901e35196730 21,128,131,134-135
+docs/docs/sglang-diffusion/cache_dit.mdx
+  s_abdfe3df753d43::t_08b3ddd462cef7 819-833,847
+python/sglang/multimodal_gen/runtime/cache/cache_dit_integration.py
+  s_abdfe3df753d43::t_c33a82327a90bb 17,19,168-193,212-222,224,231-297,301,315-320,324,328-348,920-925,981-982,993,1006,1102-1104,1130,1136-1139
+python/sglang/multimodal_gen/runtime/distributed/__init__.py
+  s_abdfe3df753d43::t_8ef393b8d124a0 22,62
+python/sglang/multimodal_gen/runtime/distributed/parallel_state.py
+  s_abdfe3df753d43::t_5dbc6e9a8724ab 61-63,80,230,248,257,282-286,406,411,606-626,991-992,1021,1058-1070
+python/sglang/multimodal_gen/test/unit/test_cache_dit_cfg_sp_tp_parallel.py
+  s_abdfe3df753d43::t_2857c6adc8c6c0 1-462
+python/sglang/multimodal_gen/test/unit/test_cache_dit_integration.py
+  s_abdfe3df753d43::t_c2334de48f7f0c 136,179,272-494,881-885
+python/sglang/srt/arg_groups/deepseek_v4_hook.py
+  s_abdfe3df753d43::t_31f329138826a8 101-109,116,121
+python/sglang/srt/arg_groups/engram_config.py
+  s_abdfe3df753d43::t_d07fb8a51c4131 28-29,150,154
+python/sglang/srt/arg_groups/fields/exec_.py
+  s_abdfe3df753d43::t_b51344b5fb9b34 1381
+python/sglang/srt/disaggregation/decode.py
+  s_abdfe3df753d43::t_af86e702ed0481 3508,3510
+python/sglang/srt/disaggregation/prefill.py
+  s_abdfe3df753d43::t_70b0f69cb6fc52 839,1509
+python/sglang/srt/environ.py
+  s_abdfe3df753d43::t_aa293bbab9ed99 1576-1579,2085-2086
+python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py
+  s_abdfe3df753d43::t_0d9ad93106585e 4,81,448-467,683-684,706-727,1029-1030,1035,1094,1096,1106,1374,1383,1389-1395,1426,1435-1452,1602,1612-1618,1859-1864,1866-1867,2048-2123,3084-3093,3969,3972-3984,4508,4511-4512,4881-4890
+python/sglang/srt/hardware_backend/npu/attention/ascend_gdn_backend.py
+  s_abdfe3df753d43::t_e191d6692a3782 28-30,47-72,128
+python/sglang/srt/hardware_backend/npu/attention/ascend_hybrid_linear_attn_backend.py
+  s_abdfe3df753d43::t_b9abe2a231efd7 11,62-67
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_abdfe3df753d43::t_4d08548b47c4ed 85-86,477
+python/sglang/srt/layers/engram.py
+  s_abdfe3df753d43::t_ddf5c08d37bfce 92-97,1552-1556,1654-1668,1846-1851,1903-1955
+python/sglang/srt/layers/offloader.py
+  s_abdfe3df753d43::t_3ebd5b810b383a 547-553
+python/sglang/srt/live_update/stage_checks.py
+  s_abdfe3df753d43::t_d411ebb137601c 157
+python/sglang/srt/managers/scheduler.py
+  s_abdfe3df753d43::t_09bc59cc6e1349 916,922,1272-1277,1279,1290,1294-1298,1305-1306,1314,1325,1330-1331,1358,1378-1379,1388,1391,1396,1403-1404,1413-1414,1416,1429-1430,1440-1441,1468,1564,1979,1981,1983-1985,2148,2150,2169,2172,2568,3283,3670,3828-3829,4445-4446,7048,7144,7157,7202,8047-8048
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_abdfe3df753d43::t_8381d2d4e96f33 296-297,1155,1157-1160,1880,1947-1948
+python/sglang/srt/managers/scheduler_components/internal_state.py
+  s_abdfe3df753d43::t_7223083dcb30d6 85,95,143-144,303,312,316
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  s_abdfe3df753d43::t_50dcaa8c1a4cff 54,201-202
+python/sglang/srt/managers/scheduler_components/metrics_reporter.py
+  s_abdfe3df753d43::t_a773186a509607 366-367,525-526,532,535,538,1035-1037
+python/sglang/srt/managers/scheduler_components/post_capture_transient.py
+  s_abdfe3df753d43::t_01d0cf73154bb8 59-60,216,289
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  s_abdfe3df753d43::t_66eba42828b97f 138,190-191,251-252,285-286,288,707-708
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_abdfe3df753d43::t_3756583609eb1f 841-843
+python/sglang/srt/models/qwen3_5.py
+  s_abdfe3df753d43::t_cc6da1dfa139d9 1648-1650
+python/sglang/srt/models/qwen3_5_mtp.py
+  s_abdfe3df753d43::t_afda1d55b5f4ba 53-54,254-337,404-408
+python/sglang/srt/speculative/base_spec_worker.py
+  s_abdfe3df753d43::t_6ed69174eba390 164-170,175-176,179-180
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_abdfe3df753d43::t_3593b5f3573931 6,1369-1390,1711,1717-1720,1825-1841,1843-1844,1877-1878,1902-1906
+python/sglang/srt/speculative/external_corpus_manager.py
+  s_abdfe3df753d43::t_b603e38f5bc7dc 27,33-34
+python/sglang/srt/speculative/multi_layer_eagle_worker_v2.py
+  s_abdfe3df753d43::t_0a5b4fe4a5aa93 1152,1155-1158,1201-1216,1218,1223-1228
+rust/sglang-processor/src/chat_protocol.rs
+  s_abdfe3df753d43::t_1c9db5e5a3de72 1,3,5-8,14,17-18,22-312,314,331-523
+rust/sglang-processor/src/lib.rs
+  s_abdfe3df753d43::t_f54b638a6c50b2 10,27-29,39-42,66
+rust/sglang-processor/src/openai/chat.rs
+  s_abdfe3df753d43::t_e9ed197428d76e 431-443,465,475,511-513,568,670-676,804-806,825-830,852-854,2079-2106
+rust/sglang-processor/src/openai/mod.rs
+  s_abdfe3df753d43::t_cce5319113a7bf 20-21
+rust/sglang-processor/src/render/media.rs
+  s_abdfe3df753d43::t_5ce4192ae120d4 77,103-113
+rust/sglang-processor/src/render/mod.rs
+  s_abdfe3df753d43::t_b08ba477021d27 27,46,525-572,762-812
+rust/sglang-processor/src/render/models/deepseek_v4.rs
+  s_abdfe3df753d43::t_c275c859bfcb92 22,373,377
+rust/sglang-processor/src/render/models/kimi_k3.rs
+  s_abdfe3df753d43::t_f45aaac034b764 14-15,86,89,216-219
+rust/sglang-processor/src/render/models/minimax_m3.rs
+  s_abdfe3df753d43::t_ff218903ea36ab 19,148-154
+rust/sglang-processor/src/render/models/qwen38.rs
+  s_abdfe3df753d43::t_9b6707438eeb81 16,95
+rust/sglang-processor/src/render/models/template_context.rs
+  s_abdfe3df753d43::t_95f3d363e6545e 11,77,82
+rust/sglang-processor/src/render/reasoning.rs
+  s_abdfe3df753d43::t_f853716a823a5b 6-7,14-15,28-87,91-93,96,98,110,114-240
+rust/sglang-processor/src/render/template.rs
+  s_abdfe3df753d43::t_e785ee8af1876b 12,14,19,28-48,65-68,90,365
+scripts/ci/npu/npu_ci_install_dependency.sh
+  s_abdfe3df753d43::t_59895f5f424af4 15
+sgl-router/src/protocol/responses/mod.rs
+  s_abdfe3df753d43::t_6d58910aab6e5c 299-308,323-325,339-353
+sgl-router/src/protocol/responses/request.rs
+  s_abdfe3df753d43::t_69dc20b223f6a8 7,25-26,32-155,245-251,266,300-306,430-434,539-575,639-640,808-813,818,820-843,845-851,872,881-922,935-936,987,1193-1353
+sgl-router/src/protocol/responses/response.rs
+  s_abdfe3df753d43::t_1652a294fbaf0a 9-10,81,190-229
+sgl-router/src/protocol/responses/stream.rs
+  s_abdfe3df753d43::t_bebfd51cca661e 10-11,301,303,307,336-343,424-426,732-778
+test/registered/kernels/ops/moe/test_muse_spark_nvfp4_w4a16_moe.py
+  s_abdfe3df753d43::t_7e64c4d6e23bea 246
+test/registered/model_loading/test_offloader_shuffled_weights.py
+  s_abdfe3df753d43::t_a97397abb5ee8e 1-67
+test/registered/npu/rl/state_transitions/test_npu_device_barrier.py
+  s_abdfe3df753d43::t_310ef8fe306545 74
+test/registered/spec/dspark/test_dspark_info_dumper.py
+  s_abdfe3df753d43::t_69d1ebef6ac9f3 104
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  s_abdfe3df753d43::t_68f664e0657b19 1507,1548,1551,1785
+test/registered/unit/dllm/test_nemotron_fast_diffuser.py
+  s_abdfe3df753d43::t_03f4501cddaff5 672
+test/registered/unit/hardware_backend/mlx/test_attention_patching.py
+  s_abdfe3df753d43::t_75832f7996eb1b 426,1222,1227
+test/registered/unit/layers/test_engram_all_gather.py
+  s_abdfe3df753d43::t_2089c89b507d8c 1-146
+test/registered/unit/layers/test_engram_lookup_all_gather.py
+  s_abdfe3df753d43::t_cbfb9b44b6510c 1-215
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  s_abdfe3df753d43::t_91b2580144d5cd 71-72,444
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_abdfe3df753d43::t_3b26183a1fbe20 150-151
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  s_abdfe3df753d43::t_f9ae48c4becedf 128-129
+test/registered/unit/managers/test_mix_with_running_mamba_track.py
+  s_abdfe3df753d43::t_da7efad5a2a921 278-279
+test/registered/unit/managers/test_pp_war_barrier.py
+  s_abdfe3df753d43::t_38fc6006f48a76 56,59,105
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  s_abdfe3df753d43::t_5d3ac4e45a4fc0 602
+test/registered/unit/managers/test_scheduler_flush_cache_after_retract.py
+  s_abdfe3df753d43::t_63597eaddd1f5b 92
+test/registered/unit/managers/test_scheduler_graceful_exit.py
+  s_abdfe3df753d43::t_bdb5595e3d37fb 143
+test/registered/unit/managers/test_scheduler_input_blocker.py
+  s_abdfe3df753d43::t_e796f8bd4db0f1 221
+test/registered/unit/managers/test_scheduler_weight_version_tracking.py
+  s_abdfe3df753d43::t_36ca8d9b8c4c5b 80-81,218
+test/registered/unit/mem_cache/test_hybrid_cache_checkpoints_level.py
+  s_abdfe3df753d43::t_09669e04f4cc95 433-434
+test/registered/unit/model_executor/test_deep_gemm_budget_participation.py
+  s_abdfe3df753d43::t_29564b9f6ddc7e 143
+test/registered/unit/model_executor/test_post_capture_headroom.py
+  s_abdfe3df753d43::t_24079380493336 283,376
+test/registered/unit/model_executor/test_weight_update_tensor_rank.py
+  s_abdfe3df753d43::t_641caf04ed5a55 146
+test/registered/unit/models/test_deepseek_v4_amd_tp4.py
+  s_abdfe3df753d43::t_593027d8fa9625 11,162-164,420-422,478-536
+test/registered/unit/npu/attention/test_npu_ascend_backend.py
+  s_abdfe3df753d43::t_ab26283792c288 21-25,39,43,54-258,995,1390
+test/registered/unit/npu/attention/test_npu_flash_mla.py
+  s_abdfe3df753d43::t_b85ebe1dea4166 29,203-207
+test/registered/unit/npu/test_dsv4_prefill_max_context.py
+  s_abdfe3df753d43::t_97ff31a4c83cd2 45
+test/registered/unit/observability/test_forward_pass_metrics.py
+  s_abdfe3df753d43::t_c4b8645d4400fc 262,364-365
+test/registered/unit/spec/test_dflash_confidence_verify.py
+  s_abdfe3df753d43::t_b4ef0456496458 272
+test/registered/unit/spec/test_eagle_adaptive_context.py
+  s_abdfe3df753d43::t_96a209166a7e44 36
+test/registered/unit/spec/test_spec_cuda_graph_runners.py
+  s_abdfe3df753d43::t_037061ecfecc81 44,149,162,165
+test/registered/unit/speculative/test_pd_ngram_draft_input.py
+  s_abdfe3df753d43::t_ea0ce98ae3f9f5 156,162
+test/registered/unit/utils/test_offloader.py
+  s_abdfe3df753d43::t_3f76eec7d34232 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "1bbe141a21e09b2431912bbbc2f4d637efe66ceb",
+  "prompts": {},
+  "sessions": {
+    "s_abdfe3df753d43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ed8f2329-c4c4-4dfe-a6b2-18a4868aac4b",
+        "model": "unknown"
+      },
+      "human_author": "Jianliang Qi <jianliang5669@gmail.com>"
+    }
+  }
+}

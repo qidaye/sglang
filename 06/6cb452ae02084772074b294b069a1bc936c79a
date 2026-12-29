@@ -1,0 +1,21 @@
+python/sglang/srt/managers/cache_controller.py
+  s_fdb2f7f11edba1::t_c755f5613769d1 1350-1352
+test/registered/unit/mem_cache/test_hicache_async_load_enqueue.py
+  s_fdb2f7f11edba1::t_18c342a3229770 326-327
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "066cb452ae02084772074b294b069a1bc936c79a",
+  "prompts": {},
+  "sessions": {
+    "s_fdb2f7f11edba1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "99c85292-a32c-414a-ace9-ca189b4b6f31",
+        "model": "unknown"
+      },
+      "human_author": "Jianliang Qi <jianliang5669@gmail.com>"
+    }
+  }
+}

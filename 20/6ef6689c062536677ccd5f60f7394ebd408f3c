@@ -1,0 +1,25 @@
+python/sglang/srt/managers/cache_controller.py
+  s_fdb2f7f11edba1::t_3889b57e21968b 133-139,286-301,1241-1242,1284-1287,1292-1295,1297-1298,1300,1328-1330,1352-1380,1399-1427
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_fdb2f7f11edba1::t_6459f47820fe69 848-850,859-862,6032
+python/sglang/test/hicache_write_back_fixtures.py
+  s_fdb2f7f11edba1::t_4e0772567c956c 174-177
+test/registered/unit/disaggregation/test_decode_hicache_l2.py
+  s_fdb2f7f11edba1::t_6b4593c6bc3697 98-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "206ef6689c062536677ccd5f60f7394ebd408f3c",
+  "prompts": {},
+  "sessions": {
+    "s_fdb2f7f11edba1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "99c85292-a32c-414a-ace9-ca189b4b6f31",
+        "model": "unknown"
+      },
+      "human_author": "Jianliang Qi <jianliang5669@gmail.com>"
+    }
+  }
+}

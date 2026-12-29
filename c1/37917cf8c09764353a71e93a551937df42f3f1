@@ -1,0 +1,19 @@
+test/registered/unit/mem_cache/test_hicache_async_load_enqueue.py
+  s_fdb2f7f11edba1::t_889c92ba5de129 153-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "c137917cf8c09764353a71e93a551937df42f3f1",
+  "prompts": {},
+  "sessions": {
+    "s_fdb2f7f11edba1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "99c85292-a32c-414a-ace9-ca189b4b6f31",
+        "model": "unknown"
+      },
+      "human_author": "Jianliang Qi <jianliang5669@gmail.com>"
+    }
+  }
+}

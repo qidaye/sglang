@@ -1,0 +1,21 @@
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_c9655895e5151a::t_0d6e15c1f1b982 6403-6405,6408-6410,6412
+test/registered/unit/mem_cache/test_hicache_async_load_enqueue.py
+  s_c9655895e5151a::t_ac9be33652f42e 22,847-871
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "eb6dab710d49118d47f6fa0ce68417910a685ed1",
+  "prompts": {},
+  "sessions": {
+    "s_c9655895e5151a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "587dbbfb-8876-499f-91f1-a65e9468f708",
+        "model": "unknown"
+      },
+      "human_author": "Jianliang Qi <jianliang5669@gmail.com>"
+    }
+  }
+}
